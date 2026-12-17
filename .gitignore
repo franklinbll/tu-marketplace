@@ -1,0 +1,21 @@
+# Environment and secrets (this repository should never contain any)
+.env
+.env.*
+*.pem
+*.key
+
+# Original-project artifacts that must not be published here
+manifest.json
+manifest.json.tmp
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Dependencies and build output (none expected in this repository)
+node_modules/
+dist/
+.expo/
